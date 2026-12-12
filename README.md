@@ -16,10 +16,14 @@ M5Stackシリーズを中心に、EnOceanセンサーの受信・送信を手軽
 - M5Stick Module（HAT接続）  
   https://github.com/xmakers-lab/enocean-m5stick
 
-- Wio BG770A（LTE-M / NB-IoT セルラー接続）  
-  https://github.com/xmakers-lab/enocean-wio-bg770a
-
 それぞれの詳細は各リポジトリをご参照ください。
+
+---
+
+## ソフトウェア・連携サンプル
+
+- Wio BG770A 向け（EnOceanユニットで受信し、LTE-M / NB-IoT でクラウドへ送信）  
+  https://github.com/xmakers-lab/enocean-wio-bg770a
 
 ---
 
