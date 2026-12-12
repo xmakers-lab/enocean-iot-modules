@@ -13,6 +13,9 @@ M5Stackシリーズを中心に、EnOceanセンサーの受信・送信を手軽
 - M5Stack Unit（Grove接続）  
   https://github.com/xmakers-lab/enocean-m5-unit
 
+- M5Stack Module（M-Bus接続・本体底面に重ねるタイプ）  
+  サンプル: https://github.com/xmakers-lab/enocean-m5-unit/tree/main/examples/receive_basic_mbus
+
 - M5Stick Module（HAT接続）  
   https://github.com/xmakers-lab/enocean-m5stick
 
